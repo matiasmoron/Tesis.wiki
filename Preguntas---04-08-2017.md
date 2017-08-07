@@ -6,3 +6,5 @@
 
 - Imprimir
             Donde va a ir? que va a tener?
+
+- Técnicos: pertenecen a un servicio?
